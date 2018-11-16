@@ -1,2 +1,2 @@
 # redeem^ 模式
-# <Bots> 参数
+# \<Bots\> 参数
