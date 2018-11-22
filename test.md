@@ -2,7 +2,7 @@
 
 **ASF 可以在后台帮您激活序列号**（**[后台游戏激活器](dfgdfhdfgh)**&#8203;功能）。
 
-Welcome to ASF wiki. Wiki is an online help that、**[AAA](aaaaa)**、**[AAA](aaaaa)**、**[AAA](aaaaa)**、**[AAA](aaaaa)**、such as frequently asked questions, possible issues, usage, setting up, and many more. This is what you should follow if you want to learn how ASF works, especially how to install, configure, and use it.
+Welcome to ASF wiki. Wiki is an online help **that、**[AAA](aaaaa)**、**[AAA](aaaaa)**、**[AAA](aaaaa)**、**[AAA](aaaaa)**、such as frequently asked questions, possible issues, usage, setting up, and many more. This is what you should follow if you want to learn how ASF works, especially how to install, configure, and use it.
 
 You can change wiki language by adding `-locale` string to any visited page. 啊啊啊啊啊啊&#8203;**[哈哈哈](http://123456.cc)**&#8203;，啊啊啊 **[啊啊啊](http://123456.cc)** 啊啊[**啊啊**](766767)啊啊，**[啊啊啊啊](kkk)嗷嗷**，啊
 
