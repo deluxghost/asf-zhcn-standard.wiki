@@ -2,7 +2,7 @@
 
 Welcome to ASF wiki. Wiki is an online help that covers many different subjects such as frequently asked questions, possible issues, usage, setting up, and many more. This is what you should follow if you want to learn how ASF works, especially how to install, configure, and use it.
 
-You can change wiki language by adding `-locale` string to any visited page. 啊啊啊啊啊啊&#8203;**[哈哈哈](http://123456.cc)**&#8203;，啊啊啊 **[啊啊啊](http://123456.cc)** 啊啊啊啊啊啊
+You can change wiki language by adding `-locale` string to any visited page. 啊啊啊啊啊啊&#8203;**[哈哈哈](http://123456.cc)**&#8203;，啊啊啊 **[啊啊啊](http://123456.cc)** 啊啊**啊啊**啊啊
 
 啊啊啊啊啊&#8203;**[哈哈哈](http://123456.cc)**&#8203;啊啊啊啊 If you'd like to see a wiki page in given fixed point of time (for example for a bit older ASF release), use revisions that are available on top of each page and pick a date that is appropriate for the date of your ASF release. We keep all pages available for current, as well as previous major ASF version.
 
