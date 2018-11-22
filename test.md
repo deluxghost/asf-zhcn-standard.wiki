@@ -1,6 +1,6 @@
 # Home
 
-**ASF 可以在后台帮您激活序列号**（**[后台游戏激活器](dfgdfhdfgh)**功能）。
+**ASF 可以在后台帮您激活序列号**（**[后台游戏激活器](dfgdfhdfgh)**&#8203;功能）。
 
 Welcome to ASF wiki. Wiki is an online help that covers many different subjects such as frequently asked questions, possible issues, usage, setting up, and many more. This is what you should follow if you want to learn how ASF works, especially how to install, configure, and use it.
 
